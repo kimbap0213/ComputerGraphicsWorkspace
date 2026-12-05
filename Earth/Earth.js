@@ -91,9 +91,8 @@ function render() {
     gl.uniform1f(applyTextureLoc, applyTexture);
     gl.uniform1f(applyShadingLoc, applyShading);
 
-    for (let i = 0; i < points.length; i += 3) {
-        gl.drawArrays(gl.TRIANGLES, i, 3);
-    }
+    
+    gl.drawArrays(gl.TRIANGLES, 0, points.length);
 
     requestAnimationFrame(render);
 }
